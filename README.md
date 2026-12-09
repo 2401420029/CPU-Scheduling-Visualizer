@@ -30,7 +30,7 @@ CPU-Scheduling-Visualizer/
     └── config.toml
 Installation and Execution
 1. Clone the repository
-git clone https://github.com/sakshiijain24/CPU-Scheduling-Visualizer.git
+git clone https://github.com/2401420029/CPU-Scheduling-Visualizer/edit/main/README.md#L33C72
 2. Navigate to the project folder
 cd CPU-Scheduling-Visualizer
 3. Install dependencies
