@@ -47,5 +47,5 @@ Purpose
 This project is developed as an educational tool to help students understand CPU scheduling algorithms through interactive simulation and visualization.
 
 Author
-Sakshi Jain
+Priyanshi
 B.Tech Computer Science Engineering – Data Science
